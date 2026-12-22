@@ -112,7 +112,7 @@
    アプリを追加するときは、該当する一覧に1行加えてください。
    url を "" にすると「公開URL未設定」として表示されます。 */
 
-const UPDATED = "2026-12-15";
+const UPDATED = "2026-12-22";
 
 // 校務ツール
 const KOUMU = [
@@ -120,6 +120,7 @@ const KOUMU = [
   { icon: "📝", name: "週案作成サポート",     desc: "専科教員の週案を作成。振替・補欠の選択にも対応。", url: "https://syuan-build.vercel.app/",          tags: ["専科"] },
   { icon: "📊", name: "時間割集計",           desc: "Word時間割から学年別・教科別の時数を集計し、時数集計表Excelへ一括書き込み。", url: "https://jisu-syukei.vercel.app/", tags: ["教務"] },
   { icon: "🌸", name: "さくら週予定 作成",     desc: "A時間割・B時間割から週予定シートを自動生成。",    url: "https://sakura-week.vercel.app/", tags: ["特別支援"] },
+  { icon: "📌", name: "依頼管理",             desc: "メール・紙・文書データで来る依頼を締切順に管理。締切の数日前と当日にカレンダーで通知、毎朝のまとめメール。Googleスプレッドシート＋GAS（自分用。schoolのアカウントで開く）。", url: "https://docs.google.com/spreadsheets/d/1dJMdFVm01ga9NqJk9GqADI-sPokhppqknZIONJQFGzA/edit", tags: ["自分用"] },
   { icon: "📋", name: "提出チェック",         desc: "担任から教務への提出物を、提出物ごとのタブでクラス別に確認。締切後の未提出を表示、催促の文をコピー。データはブラウザ内に保存。", url: "https://teishutsu-check.vercel.app/", tags: ["教務"] },
   { icon: "🖨️", name: "PDF一括結合",           desc: "各部のフォルダにあるPDFを登録しておき、ボタン1つで最新版を1つに結合して印刷。元のWordの更新忘れも警告。転入生の配付資料などに。登録内容は各自のブラウザ内に保存。", url: "https://kyoin-portal.vercel.app/pdf-ketsugo/", tags: ["教務"] },
   { icon: "👥", name: "学級編制",             desc: "新1年生の学級編制。Excel取込・自動編制・名簿印刷。データはブラウザに保存しません。", url: "https://siro9ma29.github.io/gakkyu-hensei/", tags: ["1年"] },
